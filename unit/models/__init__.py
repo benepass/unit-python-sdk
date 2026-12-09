@@ -1,10 +1,6 @@
 import json
 
-try:
-    from typing import TypeVar, Generic, Union, Optional, Literal, List, Dict
-except ImportError:
-    from typing import TypeVar, Generic, Union, Optional, List, Dict
-    from typing_extensions import Literal
+from typing import TypeVar, Generic, Union, Optional, Literal, List, Dict
 
 from datetime import datetime, date
 

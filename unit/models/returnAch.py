@@ -1,8 +1,5 @@
 import json
-try:
-    from typing import Literal
-except ImportError:
-    from typing_extensions import Literal
+from typing import Literal
 from unit.models import *
 
 AchReturnReason = Literal["InsufficientFunds", "Unauthorized", "UncollectedFunds"]

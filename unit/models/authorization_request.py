@@ -1,9 +1,5 @@
 import json
-try:
-    from typing import Optional, Literal
-except ImportError:
-    from typing import Optional
-    from typing_extensions import Literal
+from typing import Optional, Literal
 from unit.models import *
 from unit.utils import date_utils
 

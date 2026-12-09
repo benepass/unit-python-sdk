@@ -1,10 +1,6 @@
 import json
 from unit.utils import date_utils
-try:
-    from typing import Optional, IO, Literal
-except ImportError:
-    from typing import Optional, IO
-    from typing_extensions import Literal
+from typing import Optional, IO, Literal
 from unit.models import *
 
 CheckDepositStatus = Literal["AwaitingImages", "AwaitingFrontImage", "AwaitingBackImage", "Pending", "PendingReview",
