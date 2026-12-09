@@ -1,7 +1,6 @@
 import json
 from datetime import datetime, date
-from typing import Optional, Dict, List
-from typing_extensions import Literal
+from typing import Optional, Dict, List, Literal
 
 from unit.models import Relationship, UnitParams, UnitRequest
 from unit.utils import date_utils

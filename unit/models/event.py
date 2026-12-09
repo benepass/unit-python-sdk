@@ -1,10 +1,6 @@
 from unit.utils import to_relationships
 
-try:
-    from typing import Literal, Optional
-except ImportError:
-    from typing import Optional
-    from typing_extensions import Literal
+from typing import Literal, Optional
 from unit.utils import date_utils
 from unit.models import *
 
